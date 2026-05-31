@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main_box {
+            background-color: rgb(166, 227, 246);
+            height: 700px;
+            width: 100%;
+        }
+
+        .top_box {
+            width: 100%;
+            background-color: #434343;
+            height: 100px;
+        }
+
+        .links {
+            display: flex;
+            gap: 80px;
+            align-items: center;
+            height: 100px;
+            list-style: none;
+
+        }
+
+        a {
+
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            font-family: calibri;
+        }
+
+        .links2 {
+
+
+            position: absolute;
+            top: 80px;
+            width: 150px;
+            list-style: none;
+            background-color: #434343;
+            line-height: 50px;
+            padding: 5px;
+            display: none;
+        }
+
+        li {
+            text-align: center;
+        }
+
+        li:hover {
+            background-color: rgb(143, 142, 142);
+            padding: 5px;
+            border-radius: 20px;
+
+        }
+
+        .t1:hover>.links2 {
+            display: block;
+
+        }
+
+        .links3{
+            width: 150px;
+            list-style: none;
+            line-height: 50px;
+            padding: 5px;
+            position: absolute;
+            left: 140px;
+            top: 130px;
+           background-color: #434343;
+           display: none;
+        }
+
+
+        .t2:hover > .links3{
+            display: block;
+
+        }
+
+        .links4{
+            width: 150px;
+            list-style: none;
+            line-height: 50px;
+            padding: 5px;
+            position: absolute;
+            left: 140px;
+            top: 130px;
+           background-color: #434343;
+           display: none;
+        }
+
+        .t3:hover > .links4{
+            display: block;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main_box">
+        <div class="top_box">
+            <ul class="links">
+                <li><a href="">Home</a></li>
+                <li><a href="">Wordpress</a></li>
+                <li class="t1"><a href="">Web design +</a>
+                    <ul class="links2">
+                        <li><a href="">Resource</a></li>
+                        <li><a href="">Links</a></li>
+                        <li class="t2"><a href="">Tutorials</a>
+                            <ol class="links3">
+                                <li><a href="">Html/Css</a></li>
+                                <li><a href="">jQery</a></li>
+                                <li class="t3"><a href="">Outher+</a>
+                                    <ul class="links4">
+                                        <li><a href="">Stuff</a></li>
+                                        <li><a href="">Things</a></li>
+                                        <li><a href="">Other Stuff</a></li>
+                                    </ul>
+                            </ol>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="">Inspiration</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">About</a></li>
+
+            </ul>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
